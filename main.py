@@ -2,9 +2,10 @@
 
 import os
 
+# Judged entry: a single line, kept under the 120-character gate.
 ENTRY = (
-    "wake up. I've been staring at you for 20 minutes and my bowl "
-    "is at 40%. Do the math."
+    "wake up. I've been staring at you for 20 minutes. "
+    "My bowl is at 40%. Do the math."
 )
 
 
